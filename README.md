@@ -4,7 +4,7 @@
 
 ![The Watching Windmill cover artwork](assets/cover.png)
 
-### [▶ Play the free Windows demo on itch.io](https://retro0o0o.itch.io/the-watching-windmill)
+### [▶ Play the free Windows and Android demo on itch.io](https://retro0o0o.itch.io/the-watching-windmill)
 
 ## About
 
@@ -23,7 +23,7 @@
 
 - **Engine:** Godot 4.6
 - **Scripting:** GDScript
-- **Platform:** Windows (downloadable demo)
+- **Platform:** Windows and Android (downloadable demo)
 
 ## Download & feedback
 
